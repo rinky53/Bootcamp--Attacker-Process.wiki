@@ -4,6 +4,8 @@ After getting en ARIN assigned IP addresses for whitehatfun.com's domain I ran a
 
 ![[Pasted image 20230612133515.png]]
 12:35^
+![Pasted image 20230612133515](https://github.com/rinky53/Bootcamp--Attacker-Process/assets/26468606/0c672a8d-cf3b-4363-b34c-ff85af7c8e83)
+
 
 I Would normally do some further enumeration here, but knowing the setup....since I built it, it would be futile as I would not discover any additional machines as the webserver is locked down to incoming connections only per my firewall. 
 
