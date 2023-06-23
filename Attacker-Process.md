@@ -89,10 +89,17 @@ Now we can free ourselves from that risky RDP session and manage jenkins through
 ![Pasted image 20230613173536](https://github.com/rinky53/Bootcamp--Attacker-Process/assets/26468606/57173889-491c-4e16-9d49-ff6ce59f3614)
 
 We can use powershell to copy files from this computer to another I and do just that to get "whoami.exe" onto the domain controller. We set up a listener and then use Invoke-Command to execute the file we just sent to the DC to attempt to gain a reverse shell:
-![[Pasted image 20230613175837.png]]
+
+![Pasted image 20230613175837](https://github.com/rinky53/Bootcamp--Attacker-Process/assets/26468606/60d79c0a-94f3-4ce4-aab5-5d8f73448585)
+
 Now that we are in we can change passwords, add accounts or do whatever else we please. Below, I'll change the Administrator password just for fun and I'll download a crypto-locker for extortion purposes:
-![[Pasted image 20230613180252.png]]
+
+![Pasted image 20230613180252](https://github.com/rinky53/Bootcamp--Attacker-Process/assets/26468606/4122b661-69db-44aa-8239-47ec89d24f96)
+
 For the final send off:
-![[Pasted image 20230613181659.png]]
+
+![Pasted image 20230613181659](https://github.com/rinky53/Bootcamp--Attacker-Process/assets/26468606/af14eb53-ae9d-40ba-ac54-f8fdd3bfda20)
+
 Now I execute the file via the remote shell connection to my Kali box and watch my lab go up in flames:
-![[Pasted image 20230613182257.png]]
+
+![Pasted image 20230613182257](https://github.com/rinky53/Bootcamp--Attacker-Process/assets/26468606/713c1582-a91c-42c0-ba58-d5bcdaf1b13b)
