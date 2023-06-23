@@ -2,8 +2,6 @@
 
 After getting en ARIN assigned IP addresses for whitehatfun.com's domain I ran an NMAP scan on the list and found that there was a server listening on port 80. I opened up a browser and began enumerating it. Quickly I noticed a "Upload" directory and thought it would be super useful if I could upload some form of script to build a reverse shell back to my machine or better yet, even just load an executable:
 
-![[Pasted image 20230612133515.png]]
-12:35^
 ![Pasted image 20230612133515](https://github.com/rinky53/Bootcamp--Attacker-Process/assets/26468606/0c672a8d-cf3b-4363-b34c-ff85af7c8e83)
 
 
@@ -21,8 +19,9 @@ I decide to create a phishing campaign that I will send out to a list of usernam
 ![Pasted image 20230612135800](https://github.com/rinky53/Bootcamp--Attacker-Process/assets/26468606/b3ba2303-9763-4875-80c6-d509e39668e5)
 
 The first thing I need to do is establish some form of persistence. If the user didn't already know this file was bogus, they will now and I may not get another window of opportunity to establish a foothold. While I have a shell opened, I need to see what privileges the connected account has...maybe I got lucky and can make domain changes on my first try!
-![[Pasted image 20230612140349.png]]
+
 ![Pasted image 20230612140349](https://github.com/rinky53/Bootcamp--Attacker-Process/assets/26468606/113cbd0a-53ee-45f5-a63d-0c1a2943042b)
+
 No such luck. This is a standard user, however they are associated with the BUILTIN\Administrators group which may aid us in application usage, tool installation and UAC avoidance. We also note that the Domain controller is named "WHITEHATFUN-DC" which we will save for later. We also notice that they are a part of a GPO called BadGuysGPO that we may be able to exploit later for nefarious purposes....wonder what that guy did that's so bad? Maybe it's because of poor security hygiene so let's see if there are any useful documents:
 ![Pasted image 20230612163937](https://github.com/rinky53/Bootcamp--Attacker-Process/assets/26468606/1cbd21eb-aa62-4c55-a28d-c0c09c31f208)
 
